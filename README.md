@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Library Management System API
 
 ![Django](https://img.shields.io/badge/Django-5.2.5-green.svg)
@@ -307,3 +308,6 @@ SIMPLE_JWT = {
 ## License
 
 This project is licensed under the MIT License.
+=======
+# library-Mangament-System
+>>>>>>> c7b5b4908ed507d75d88c2569f0548e4fca29627
